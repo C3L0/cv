@@ -25,7 +25,7 @@ TARGET_DIR="modules/${LANG}/${COMPANY}"
 mkdir -p "$TARGET_DIR"
 
 # Create the 4 files safely (touch creates them if missing, updates timestamp without wiping content if existing)
-FILES=("jobtitle.tex" "profile.tex" "projects.tex" "skills.tex")
+FILES=("jobtitle.tex" "profile.tex" "skills.tex")
 
 for file in "${FILES[@]}"; do
     touch "${TARGET_DIR}/${file}"

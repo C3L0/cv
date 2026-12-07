@@ -20,9 +20,13 @@
 \input{glyphtounicode}
 \pdfgentounicode=1
 
-% Marges & Format
-\geometry{left=0.5in, top=0.4in, right=0.5in, bottom=0.4in}
+% Marges & Format (strictement calibre pour 1 page)
+\geometry{left=0.48in, top=0.38in, right=0.48in, bottom=0.38in}
 \setlength{\footskip}{4pt}
+
+% Suppression des cesures de mots disgracieuses
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -83,7 +87,7 @@
 \input{\modulepath/profile.tex}
 \input{modules/\lang/experience.tex}
 \input{modules/\lang/education.tex}
-\input{\modulepath/projects.tex}
+\input{modules/\lang/projects.tex}
 \input{\modulepath/skills.tex}
 \input{modules/\lang/languages_interests.tex}
 
