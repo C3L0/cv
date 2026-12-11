@@ -40,7 +40,8 @@ all: $(PDF_DIR) ml de swe
 # 	$(call build_cv, CV_Antoine_Lopez_Company,<en/fr>,modules/<en/fr>/company)
 
 cv:$(PDF_DIR)
-	$(call build_cv, CV_Antoine_Lopez_Services_Techniques_Schlumberger,en,modules/en/slb)
+	$(call build_cv, CV_Antoine_Lopez_AXA,fr,modules/fr/axa)
+
 
 # ==============================================================================
 # Generic Role Targets (Toggle respective boolean flag in $(4))
